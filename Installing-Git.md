@@ -1,6 +1,6 @@
 ### Installing Git on Windows
 
-#### Step 1: Download Git for Windows
+#### 1: Download Git for Windows
 
 1. **Visit the Git website:**
    Go to the official Git website at [https://git-scm.com/](https://git-scm.com/).
@@ -8,7 +8,7 @@
 2. **Download the Git installer:**
    Click on the "Download" button, and the website should automatically detect your operating system and offer you the appropriate version. Download the installer.
 
-#### Step 2: Install Git
+#### 2: Install Git
 
 1. **Run the installer:**
    Once the download is complete, run the installer. You may need to grant administrative permissions to proceed.
@@ -28,7 +28,7 @@
    - Review your selections and click "Install" to begin the installation process.
    - Once the installation is complete, click "Finish."
 
-#### Step 3: Verify the Installation
+#### 3: Verify the Installation
 
 1. **Open a Command Prompt or Git Bash:**
    - You can use either Command Prompt or Git Bash. Git Bash provides a Unix-like terminal that many find useful for Git commands.
@@ -39,7 +39,7 @@
    ```
    You should see the version of Git you installed.
 
-#### Step 4: Basic Configuration
+#### 4: Basic Configuration
 
 1. **Set your username and email:**
    ```sh
@@ -55,7 +55,7 @@
 
 ### Installing Git on Linux
 
-#### Step 1: Update Package Index
+#### 1: Update Package Index
 
 Open your terminal and update the package index.
 
@@ -69,7 +69,7 @@ Open your terminal and update the package index.
   sudo dnf check-update
   ```
 
-#### Step 2: Install Git
+#### 2: Install Git
 
 - **Debian-based distributions (e.g., Ubuntu):**
   ```sh
@@ -91,7 +91,7 @@ Open your terminal and update the package index.
   sudo zypper install git
   ```
 
-#### Step 3: Verify the Installation
+#### 3: Verify the Installation
 
 1. **Check the Git version:**
    ```sh
@@ -99,7 +99,7 @@ Open your terminal and update the package index.
    ```
    You should see the version of Git you installed.
 
-#### Step 4: Basic Configuration
+#### 4: Basic Configuration
 
 1. **Set your username and email:**
    ```sh
