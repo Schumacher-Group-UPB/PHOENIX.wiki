@@ -44,4 +44,4 @@ For users who prefer to build PHOENIX from source, follow these steps:
 
 ---
 
-For additional guidance and troubleshooting, explore the other sections of the wiki or check the [[examples folder](https://github.com/Schumacher-Group-UPB/PHOENIX/tree/main/examples)](https://github.com/Schumacher-Group-UPB/PHOENIX/tree/main/examples) for use cases and configurations. PHOENIX is a powerful tool, and we’re here to help you get the most out of it!
+For additional guidance and troubleshooting, explore the other sections of the wiki or check the [examples folder](https://github.com/Schumacher-Group-UPB/PHOENIX/tree/main/examples) for use cases and configurations. PHOENIX is a powerful tool, and we’re here to help you get the most out of it!
