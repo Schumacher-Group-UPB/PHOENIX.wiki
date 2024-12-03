@@ -31,16 +31,16 @@ PHOENIX is a command-line program designed to simulate polariton condensates usi
 For users who prefer to build PHOENIX from source, follow these steps:
 
 1. **Install Git**  
-   Refer to [[Installing Git](https://github.com/Schumacher-Group-UPB/PHOENIX/wiki/Installing-Git)](https://github.com/Schumacher-Group-UPB/PHOENIX/wiki/Installing-Git) for guidance on setting up Git for cloning the repository.
+   Refer to [Installing Git](https://github.com/Schumacher-Group-UPB/PHOENIX/wiki/Installing-Git) for guidance on setting up Git for cloning the repository.
 
 2. **Prepare Your System**  
-   Ensure CUDA is installed and properly configured. Detailed instructions can be found in the [[Preparation for Building PHOENIX](https://github.com/Schumacher-Group-UPB/PHOENIX/wiki/Preparation-for-Building-PHOENIX)](https://github.com/Schumacher-Group-UPB/PHOENIX/wiki/Preparation-for-Building-PHOENIX) section.
+   Ensure CUDA is installed and properly configured. Detailed instructions can be found in the [Preparation for Building PHOENIX](https://github.com/Schumacher-Group-UPB/PHOENIX/wiki/Preparation-for-Building-PHOENIX) section.
 
 3. **Optional: Install SFML**  
-   If you plan to use live rendering, install SFML as described in [[SFML Rendering](https://github.com/Schumacher-Group-UPB/PHOENIX/wiki/SFML-Rendering)](https://github.com/Schumacher-Group-UPB/PHOENIX/wiki/SFML-Rendering).
+   If you plan to use live rendering, install SFML as described in [SFML Rendering](https://github.com/Schumacher-Group-UPB/PHOENIX/wiki/SFML-Rendering).
 
 4. **Build PHOENIX**  
-   Follow the instructions in [[Building PHOENIX](https://github.com/Schumacher-Group-UPB/PHOENIX/wiki/Building-PHOENIX)](https://github.com/Schumacher-Group-UPB/PHOENIX/wiki/Building-PHOENIX) to compile the program. This includes steps for configuring the Makefile and building for GPU, CPU, and optional features like SFML rendering.
+   Follow the instructions in [Building PHOENIX](https://github.com/Schumacher-Group-UPB/PHOENIX/wiki/Building-PHOENIX) to compile the program. This includes steps for configuring the Makefile and building for GPU, CPU, and optional features like SFML rendering.
 
 ---
 
