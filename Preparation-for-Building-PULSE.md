@@ -33,7 +33,7 @@ On Linux, you need to install GCC and CUDA. Here's how:
 ### **Installing CUDA**
 
 1. **Download the CUDA Toolkit**  
-   Visit the [[CUDA Toolkit download page](https://developer.nvidia.com/cuda-downloads)](https://developer.nvidia.com/cuda-downloads) and select the appropriate version for your system. Follow the instructions to download the `.deb` package.
+   Visit the [CUDA Toolkit download page](https://developer.nvidia.com/cuda-downloads) and select the appropriate version for your system. Follow the instructions to download the `.deb` package.
 
 2. **Install the CUDA Toolkit**  
    Use the downloaded `.deb` file to install CUDA. Example for Ubuntu:
@@ -100,7 +100,7 @@ On Windows, preparation requires installing Visual Studio, CUDA Toolkit, and MSY
 ### **Install Visual Studio**
 
 1. **Download Visual Studio**  
-   Go to the [[Visual Studio download page](https://visualstudio.microsoft.com/downloads/)](https://visualstudio.microsoft.com/downloads/) and download the installer.
+   Go to the [Visual Studio download page](https://visualstudio.microsoft.com/downloads/) and download the installer.
 
 2. **Install Visual Studio**  
    - Select the "Desktop Development with C++" workload.
@@ -124,7 +124,7 @@ On Windows, preparation requires installing Visual Studio, CUDA Toolkit, and MSY
 ### **Install CUDA Toolkit**
 
 1. **Download CUDA Toolkit**  
-   Download the installer from the [[CUDA Toolkit page](https://developer.nvidia.com/cuda-downloads)](https://developer.nvidia.com/cuda-downloads).
+   Download the installer from the [CUDA Toolkit page](https://developer.nvidia.com/cuda-downloads).
 
 2. **Install CUDA Toolkit**  
    Run the installer and follow the prompts.
@@ -147,7 +147,7 @@ On Windows, preparation requires installing Visual Studio, CUDA Toolkit, and MSY
 ### **Install MSYS2**
 
 1. **Download MSYS2**  
-   Visit the [[MSYS2 website](https://www.msys2.org/)](https://www.msys2.org/) and download the installer.
+   Visit the [MSYS2 website](https://www.msys2.org/) and download the installer.
 
 2. **Install MSYS2**  
    Run the installer and complete the setup.
